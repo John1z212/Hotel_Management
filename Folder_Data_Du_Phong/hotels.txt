@@ -1,0 +1,10 @@
+H01|Sunrise Hotel|Ho Chi Minh|4.5
+H02|Ocean View|Da Nang|4.8
+H03|Mountain Retreat|Da Lat|4.2
+H04|Capital Stay|Ha Noi|4.9
+H05|Riverside Resort|Can Tho|4.1
+H06|Pearl Palace|Phu Quoc|5.0
+H07|Heritage Inn|Hoi An|4.6
+H08|Golden Sand|Nha Trang|4.7
+H09|Bay View|Hai Phong|4.0
+H10|Eco Lodge|Sa Pa|4.4
